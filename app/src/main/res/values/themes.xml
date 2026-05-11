@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.MyCarStats" parent="Theme.MaterialComponents.Light" />
+</resources>
